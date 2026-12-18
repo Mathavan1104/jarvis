@@ -1,0 +1,12 @@
+.claude/
+__pycache__/
+# large voice model — users download their own (see README)
+jarvis/voices/*.onnx
+# personal runtime state
+jarvis/data/
+jarvis/jarvis_log.txt
+jarvis/jarvis_memory.md
+jarvis/model_override.txt
+.venv/
+**/.venv/
+*.pyc

@@ -1,0 +1,15 @@
+ollama>=0.4.0
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+numpy
+openwakeword>=0.6.0
+onnxruntime
+piper-tts
+pyttsx3
+psutil
+pyautogui
+pycaw
+comtypes
+pyperclip
+requests
+beautifulsoup4
